@@ -14,13 +14,13 @@ x install renux
 
 ## Code insight
 
-Total: **2,107** lines of code across **36** files in the top 5 languages.
+Total: **2,415** lines of code across **40** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 2,046 | 69 | 497 | 28 |
-| Toml | 61 | 0 | 8 | 2 |
-| Markdown | 0 | 578 | 134 | 6 |
+| Python | 2,352 | 71 | 593 | 32 |
+| Toml | 63 | 0 | 9 | 2 |
+| Markdown | 0 | 580 | 134 | 6 |
 
 ## Source
 
@@ -30,27 +30,27 @@ Total: **2,107** lines of code across **36** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.4.1` (2026-08-05)
-- **Last commit**: 2026-10-06
+- **Latest**: `v0.4.2` (2026-12-24)
+- **Last commit**: 2026-12-24
 
 ## Popularity
 
-- **Stars**: 74 · **Forks**: 3 · **Open issues**: 9 · **Contributors**: 1
+- **Stars**: 74 · **Forks**: 3 · **Open issues**: 21 · **Contributors**: 1
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 49 · **Open PRs**: 1 · **Closed issues**: 9 · **Open issues**: 0 · **Commits**: 171
+- **Releases**: 7 · **Merged PRs**: 66 · **Open PRs**: 0 · **Closed issues**: 21 · **Open issues**: 0 · **Commits**: 206
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 0 | 1 | 1 | 0 | 0 | 1 |
-| last180d | 2026-06-27 | 6 | 23 | 1 | 7 | 0 | 53 |
-| 360d | 2025-12-29 | 6 | 44 | 1 | 8 | 0 | 75 |
-| last720d | 2025-01-03 | 6 | 49 | 1 | 9 | 0 | 171 |
+| 30d | 2026-11-25 | 1 | 16 | 0 | 12 | 0 | 18 |
+| last60d | 2026-10-26 | 1 | 16 | 0 | 12 | 0 | 18 |
+| 90d | 2026-09-26 | 1 | 18 | 0 | 12 | 0 | 19 |
+| last180d | 2026-06-28 | 7 | 40 | 0 | 19 | 0 | 71 |
+| 360d | 2025-12-30 | 7 | 61 | 0 | 20 | 0 | 93 |
+| last720d | 2025-01-04 | 7 | 66 | 0 | 21 | 0 | 206 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for renux lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:44:48Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:58:22Z._
