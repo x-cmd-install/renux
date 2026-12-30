@@ -45,12 +45,12 @@ Total: **2,415** lines of code across **40** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 17 | 0 | 12 | 0 | 19 |
-| last60d | 2026-10-30 | 1 | 17 | 0 | 12 | 0 | 19 |
-| 90d | 2026-09-30 | 1 | 18 | 0 | 12 | 0 | 20 |
-| last180d | 2026-07-02 | 7 | 41 | 0 | 19 | 0 | 72 |
-| 360d | 2026-01-03 | 7 | 62 | 0 | 20 | 0 | 94 |
-| last720d | 2025-01-08 | 7 | 67 | 0 | 21 | 0 | 208 |
+| 30d | 2026-11-30 | 1 | 17 | 0 | 12 | 0 | 19 |
+| last60d | 2026-10-31 | 1 | 17 | 0 | 12 | 0 | 19 |
+| 90d | 2026-10-01 | 1 | 18 | 0 | 12 | 0 | 20 |
+| last180d | 2026-07-03 | 7 | 41 | 0 | 19 | 0 | 72 |
+| 360d | 2026-01-04 | 7 | 62 | 0 | 20 | 0 | 94 |
+| last720d | 2025-01-09 | 7 | 67 | 0 | 21 | 0 | 208 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for renux lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:53:54Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:22:44Z._
